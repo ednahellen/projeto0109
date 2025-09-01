@@ -1,0 +1,11 @@
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\bin\Debug\net48\SistemaArrecadacao.exe.config
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\bin\Debug\net48\SistemaArrecadacao.exe
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\bin\Debug\net48\SistemaArrecadacao.pdb
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.csproj.AssemblyReference.cache
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.AssemblyInfoInputs.cache
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.AssemblyInfo.cs
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.csproj.CoreCompileInputs.cache
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.exe
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.pdb
+C:\Users\edna.hsry\Downloads\SistemaArrecadacaoNET48_Fix\SistemaArrecadacao\obj\Debug\net48\SistemaArrecadacao.exe.config

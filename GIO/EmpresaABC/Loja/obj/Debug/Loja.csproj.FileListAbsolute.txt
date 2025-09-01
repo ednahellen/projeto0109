@@ -1,0 +1,12 @@
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\bin\Debug\Loja.exe.config
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\bin\Debug\Loja.exe
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\bin\Debug\Loja.pdb
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.csproj.AssemblyReference.cache
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.Properties.Resources.resources
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.csproj.GenerateResource.cache
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.csproj.CoreCompileInputs.cache
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.exe
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.pdb
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.Form1.resources
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.frmSobrenos.resources
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\EmpresaABC\Loja\obj\Debug\Loja.frmSplash.resources

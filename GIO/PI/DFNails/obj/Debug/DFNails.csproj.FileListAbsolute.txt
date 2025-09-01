@@ -1,0 +1,11 @@
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\bin\Debug\DFNails.exe.config
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\bin\Debug\DFNails.exe
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\bin\Debug\DFNails.pdb
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.csproj.AssemblyReference.cache
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.frmLogin.resources
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.frmSplash.resources
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.Properties.Resources.resources
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.csproj.GenerateResource.cache
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.csproj.CoreCompileInputs.cache
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.exe
+C:\Users\giovanne.shenrique\Documents\Visual Studio 2022\PI\DFNails\obj\Debug\DFNails.pdb

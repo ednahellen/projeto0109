@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\classes\\produtodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\classes\\produtodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\frmvoluntarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\frmvoluntarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\classes\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\classes\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|c:\\users\\edna.hsry\\downloads\\teste-20250828t112719z-1-001\\teste\\teste\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\teste\\classes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8C82E88-B2D7-4F31-8B97-A3A19A757976}|Teste\\SistemaCestas.csproj|solutionrelative:teste\\classes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "Teste\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmDashboard.cs [Design]",
+              "RelativeToolTip": "Teste\\FrmDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:02:36.859Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "Teste\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmDashboard.cs",
+              "RelativeToolTip": "Teste\\FrmDashboard.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:52:34.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmProdutos.cs",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmProdutos.cs",
+              "RelativeDocumentMoniker": "Teste\\FrmProdutos.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmProdutos.cs",
+              "RelativeToolTip": "Teste\\FrmProdutos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:45:20.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\Classes\\ProdutoDAL.cs",
+              "RelativeDocumentMoniker": "Teste\\Classes\\ProdutoDAL.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\Classes\\ProdutoDAL.cs",
+              "RelativeToolTip": "Teste\\Classes\\ProdutoDAL.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwDMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:32:59.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmMenuPrincipal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "Teste\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmMenuPrincipal.cs [Design]",
+              "RelativeToolTip": "Teste\\FrmMenuPrincipal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:32:36.577Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmProdutos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmProdutos.cs",
+              "RelativeDocumentMoniker": "Teste\\FrmProdutos.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmProdutos.cs [Design]",
+              "RelativeToolTip": "Teste\\FrmProdutos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:32:38.875Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\Classes\\Produto.cs",
+              "RelativeDocumentMoniker": "Teste\\Classes\\Produto.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\Classes\\Produto.cs",
+              "RelativeToolTip": "Teste\\Classes\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:32:57.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmMenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "Teste\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmMenuPrincipal.cs",
+              "RelativeToolTip": "Teste\\FrmMenuPrincipal.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:35:02.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmVoluntarios.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmVoluntarios.cs",
+              "RelativeDocumentMoniker": "Teste\\FrmVoluntarios.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\FrmVoluntarios.cs [Design]",
+              "RelativeToolTip": "Teste\\FrmVoluntarios.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:32:45.998Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\Classes\\Program.cs",
+              "RelativeDocumentMoniker": "Teste\\Classes\\Program.cs",
+              "ToolTip": "C:\\Users\\edna.hsry\\Downloads\\Teste-20250828T112719Z-1-001\\Teste\\Teste\\Classes\\Program.cs",
+              "RelativeToolTip": "Teste\\Classes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T20:08:40.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
